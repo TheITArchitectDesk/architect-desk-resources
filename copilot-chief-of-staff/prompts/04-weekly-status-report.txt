@@ -1,0 +1,3 @@
+Create my weekly status report for this week.
+Use the skill "weekly-status-report" and its PowerPoint template.
+Cover Monday 00:00 until now. Then give me a 3-line summary in chat and list the sources you used.
