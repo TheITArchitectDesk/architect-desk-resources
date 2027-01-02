@@ -1,3 +1,0 @@
-Create an agent called "Contract Tracker". It works for me only. It reads the contract files I add as knowledge and tells me in the chat which contracts end or renew, the last day I can cancel each one, and what they cost per year. It always names the file and clause. It answers in the chat and doesn't create files unless I ask. It never guesses dates and never gives legal advice.
-
-Important: do not create any skills for this agent. I will upload my own skill.
