@@ -1,0 +1,13 @@
+Delete the suggested prompts that Agent Builder made and add these three.
+
+TITLE: Show my contracts
+MESSAGE:
+Show me my contracts. There are 8 contract files. Read every file completely, then use the skill "contract-tracker".
+
+TITLE: What must I decide?
+MESSAGE:
+Which contracts need a decision in the next 90 days? Use the skill "contract-tracker".
+
+TITLE: Price increases
+MESSAGE:
+Which suppliers have the right to raise their price? Answer with one short table: supplier, by how much, when, file and clause. No other text, no summary.
